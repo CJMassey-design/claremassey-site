@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://claremassey.co.uk/sitemap.xml
