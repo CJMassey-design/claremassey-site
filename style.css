@@ -75,3 +75,4 @@ figcaption .place{display:block}
 .intro h3{font-weight:400;font-size:1rem;margin:1.75rem 0 .3rem}
 @media (min-width:901px){main:has(.home){display:flex;align-items:center;justify-content:center;min-height:100vh;padding-top:2.5rem;padding-bottom:2.5rem;max-width:none}.home{width:100%;max-width:min(52rem,calc((100vh - 9rem) * 1.6))}}
 @media (min-width:901px){.side{padding-top:3.25rem}}
+.intro h1{margin-bottom:1.25rem}
